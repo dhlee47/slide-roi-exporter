@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+build/
+dist/
+testcase_1/
+export/
+*.part
+.pytest_cache/

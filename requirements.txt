@@ -1,0 +1,7 @@
+numpy
+opencv-python
+scipy
+PySide6
+tifffile
+pandas
+pytest
