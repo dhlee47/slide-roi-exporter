@@ -13,6 +13,27 @@ All screenshots below show the **DAPI** channel only, from a folder of sagittal 
 | Writes | TIFF (8 or 16 bit), PNG, JPG: `G{Group}_S{Sample}_{Slide}_{Channel}_ROI{n}.tif` |
 | Needs | Windows, Python 3.10+ (the `.bat` sets everything else up) |
 
+## Demo: 20 slides, one ROI drawn
+
+One hippocampus ROI was drawn on a single reference slide (DAPI). The app placed it on the other 20 slides of the
+set, mirrored ones included, in about a minute and a half on a laptop (no GPU).
+
+**Review screen.** Each card is one slide with its ROI box; the orange tags are slides the app asks you to look at.
+Here it flagged 10 of 20, which is deliberately cautious.
+
+![Review of 20 placed slides](docs/img/10_demo_review.png)
+
+**Result: the same hippocampus ROI on every slide** (rows and columns are just the order of the slides):
+
+![Exported hippocampus ROIs](docs/img/12_demo_rois.jpg)
+
+**Result: whole-slide overviews**, each turned and mirrored into the reference orientation:
+
+![Aligned overviews](docs/img/11_demo_overviews.jpg)
+
+These were checked by eye. A few slides that sit at a different section depth, or have tissue folds or bright
+artefacts, come out slightly shifted, which is what the amber flags are for.
+
 ## Start it
 
 Double-click **`Slide ROI Exporter.bat`**. The first run creates a private `.venv` and installs the packages
