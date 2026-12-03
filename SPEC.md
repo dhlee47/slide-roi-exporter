@@ -17,7 +17,7 @@ Desktop app (Windows 11) that batch-exports consistent, zoomed ROI images (plus 
 
 ## 2. Findings from the sample data (verified)
 
-Two sample sets were inspected: `testcase_1/Image_23.vsi` (VS200, 3 stacks plus label) and the 21-slide folder `091526_..._IBA1` (`Image` to `Image_20`).
+Two sample sets were inspected: a single-slide test case, `Image_23.vsi` (VS200, 3 stacks plus label), and a 21-slide scan folder (`Image` through `Image_20`).
 
 | Item | Finding |
 |---|---|
